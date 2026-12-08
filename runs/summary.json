@@ -1,0 +1,374 @@
+{
+ "n_sweeps_all": 907,
+ "n_rows_all": 8921,
+ "n_sweeps_main": 744,
+ "n_rows_main": 7340,
+ "steps_families": 39,
+ "steps_sweeps": 148,
+ "steps_rows": 1347,
+ "width_families": 35,
+ "width_sweeps": 137,
+ "width_rows": 1815,
+ "steps_range": [
+  25,
+  4096
+ ],
+ "width_range": [
+  8,
+  128
+ ],
+ "params_range": [
+  18480,
+  7375616
+ ],
+ "slope_steps": {
+  "c2": {
+   "slope": -0.495,
+   "ci90": [
+    -0.624,
+    -0.38
+   ],
+   "per_family_median": -0.575,
+   "share_negative": 0.923
+  },
+  "c05": {
+   "slope": -0.311,
+   "ci90": [
+    -0.379,
+    -0.245
+   ],
+   "per_family_median": -0.292,
+   "share_negative": 0.821
+  },
+  "c025": {
+   "slope": -0.134,
+   "ci90": [
+    -0.206,
+    -0.069
+   ],
+   "per_family_median": -0.097,
+   "share_negative": 0.744
+  }
+ },
+ "slope_width": {
+  "c2": {
+   "slope": 0.026,
+   "ci90": [
+    -0.068,
+    0.129
+   ],
+   "per_family_median": 0.015,
+   "share_negative": 0.486
+  },
+  "c05": {
+   "slope": 0.258,
+   "ci90": [
+    0.171,
+    0.341
+   ],
+   "per_family_median": 0.276,
+   "share_negative": 0.257
+  },
+  "c025": {
+   "slope": 0.188,
+   "ci90": [
+    0.144,
+    0.232
+   ],
+   "per_family_median": 0.212,
+   "share_negative": 0.114
+  }
+ },
+ "bins_steps": [
+  {
+   "lo": 10,
+   "hi": 40,
+   "n": 68,
+   "T": 24.10619032868742,
+   "c2": 0.097,
+   "c025": 0.376,
+   "ratio": 3.4
+  },
+  {
+   "lo": 40,
+   "hi": 80,
+   "n": 73,
+   "T": 48.36483745677568,
+   "c2": 0.095,
+   "c025": 0.424,
+   "ratio": 4.1
+  },
+  {
+   "lo": 80,
+   "hi": 160,
+   "n": 425,
+   "T": 94.66178562097127,
+   "c2": 0.049,
+   "c025": 0.365,
+   "ratio": 5.6
+  },
+  {
+   "lo": 160,
+   "hi": 320,
+   "n": 103,
+   "T": 222.9286275560721,
+   "c2": 0.04,
+   "c025": 0.218,
+   "ratio": 6.3
+  },
+  {
+   "lo": 320,
+   "hi": 640,
+   "n": 30,
+   "T": 429.1170259439792,
+   "c2": 0.05,
+   "c025": 0.159,
+   "ratio": 4.5
+  },
+  {
+   "lo": 640,
+   "hi": 5000,
+   "n": 44,
+   "T": 1480.9405966101033,
+   "c2": 0.04,
+   "c025": 0.099,
+   "ratio": 2.9
+  }
+ ],
+ "slope_steps_long": {
+  "c2": {
+   "slope": -0.402,
+   "ci90": [
+    -0.901,
+    -0.057
+   ],
+   "per_family_median": -0.608,
+   "share_negative": 0.833
+  },
+  "c05": {
+   "slope": -0.351,
+   "ci90": [
+    -0.744,
+    -0.087
+   ],
+   "per_family_median": -0.66,
+   "share_negative": 0.833
+  },
+  "c025": {
+   "slope": -0.636,
+   "ci90": [
+    -0.862,
+    -0.455
+   ],
+   "per_family_median": -0.655,
+   "share_negative": 1.0
+  }
+ },
+ "slope_steps_short": {
+  "c2": {
+   "slope": -0.506,
+   "ci90": [
+    -0.638,
+    -0.398
+   ],
+   "per_family_median": -0.512,
+   "share_negative": 0.939
+  },
+  "c05": {
+   "slope": -0.307,
+   "ci90": [
+    -0.37,
+    -0.241
+   ],
+   "per_family_median": -0.268,
+   "share_negative": 0.818
+  },
+  "c025": {
+   "slope": -0.076,
+   "ci90": [
+    -0.128,
+    -0.024
+   ],
+   "per_family_median": -0.084,
+   "share_negative": 0.697
+  }
+ },
+ "n_long_families": 6,
+ "n_short_families": 33,
+ "rule": {
+  "c2": {
+   "A": 0.092,
+   "T_knee": 51,
+   "steps_exp": -0.7,
+   "width_exp": 0.026,
+   "rmse_log_within": 0.455
+  },
+  "c05": {
+   "A": 0.108,
+   "T_knee": 75,
+   "steps_exp": -0.61,
+   "width_exp": 0.258,
+   "rmse_log_within": 0.316
+  },
+  "c025": {
+   "A": 0.367,
+   "T_knee": 120,
+   "steps_exp": -0.54,
+   "width_exp": 0.188,
+   "rmse_log_within": 0.229
+  }
+ },
+ "rules_steps": {
+  "c2": {
+   "constant (shape transfer)": {
+    "mae": 0.0411,
+    "n": 109
+   },
+   "steps^-1/2 (convex bound)": {
+    "mae": 0.0265,
+    "n": 109
+   },
+   "learning-rate area": {
+    "mae": 0.0563,
+    "n": 109
+   },
+   "fitted step rescaling": {
+    "mae": 0.0332,
+    "n": 109
+   },
+   "fitted rule (this paper)": {
+    "mae": 0.0227,
+    "n": 109
+   }
+  },
+  "c05": {
+   "constant (shape transfer)": {
+    "mae": 0.031,
+    "n": 109
+   },
+   "steps^-1/2 (convex bound)": {
+    "mae": 0.0386,
+    "n": 109
+   },
+   "learning-rate area": {
+    "mae": 0.2351,
+    "n": 109
+   },
+   "fitted step rescaling": {
+    "mae": 0.025,
+    "n": 109
+   },
+   "fitted rule (this paper)": {
+    "mae": 0.0257,
+    "n": 109
+   }
+  },
+  "c025": {
+   "constant (shape transfer)": {
+    "mae": 0.0891,
+    "n": 109
+   },
+   "steps^-1/2 (convex bound)": {
+    "mae": 0.1607,
+    "n": 109
+   },
+   "learning-rate area": {
+    "mae": 0.3396,
+    "n": 109
+   },
+   "fitted step rescaling": {
+    "mae": 0.0837,
+    "n": 109
+   },
+   "fitted rule (this paper)": {
+    "mae": 0.083,
+    "n": 109
+   }
+  }
+ },
+ "rules_width": {
+  "c2": {
+   "constant in width": 0.0276,
+   "fitted width exponent": 0.028,
+   "n": 102
+  },
+  "c05": {
+   "constant in width": 0.0458,
+   "fitted width exponent": 0.0382,
+   "n": 102
+  },
+  "c025": {
+   "constant in width": 0.1072,
+   "fitted width exponent": 0.0677,
+   "n": 102
+  }
+ },
+ "width_steps": [
+  25,
+  50,
+  80,
+  100,
+  200,
+  300
+ ],
+ "control": {
+  "output fixed": {
+   "n": 12,
+   "fixed_c025": 0.114,
+   "shared_c025": 0.382,
+   "fixed_c2": 0.049,
+   "shared_c2": 0.055,
+   "best_loss_diff": -0.019,
+   "steps": [
+    100,
+    200
+   ],
+   "widths": [
+    16,
+    32,
+    64,
+    128
+   ],
+   "share_fixed_lower_c025": 1.0
+  },
+  "output and embedding fixed": {
+   "n": 43,
+   "fixed_c025": 0.013,
+   "shared_c025": 0.299,
+   "fixed_c2": 0.022,
+   "shared_c2": 0.045,
+   "best_loss_diff": -0.023,
+   "steps": [
+    80,
+    200,
+    300,
+    488
+   ],
+   "widths": [
+    16,
+    24,
+    32,
+    64,
+    128,
+    256
+   ],
+   "share_fixed_lower_c025": 1.0
+  },
+  "embedding fixed": {
+   "n": 4,
+   "fixed_c025": 0.348,
+   "shared_c025": 0.319,
+   "fixed_c2": 0.054,
+   "shared_c2": 0.024,
+   "best_loss_diff": -0.021,
+   "steps": [
+    200
+   ],
+   "widths": [
+    64,
+    128
+   ],
+   "share_fixed_lower_c025": 0.25
+  }
+ }
+}

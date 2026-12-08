@@ -1,0 +1,68 @@
+{
+ "c2": {
+  "constant (shape transfer)": {
+   "mae": 0.0411,
+   "n": 109
+  },
+  "steps^-1/2 (convex bound)": {
+   "mae": 0.0265,
+   "n": 109
+  },
+  "learning-rate area": {
+   "mae": 0.0563,
+   "n": 109
+  },
+  "fitted step rescaling": {
+   "mae": 0.0332,
+   "n": 109
+  },
+  "fitted rule (this paper)": {
+   "mae": 0.0227,
+   "n": 109
+  }
+ },
+ "c05": {
+  "constant (shape transfer)": {
+   "mae": 0.031,
+   "n": 109
+  },
+  "steps^-1/2 (convex bound)": {
+   "mae": 0.0386,
+   "n": 109
+  },
+  "learning-rate area": {
+   "mae": 0.2351,
+   "n": 109
+  },
+  "fitted step rescaling": {
+   "mae": 0.025,
+   "n": 109
+  },
+  "fitted rule (this paper)": {
+   "mae": 0.0257,
+   "n": 109
+  }
+ },
+ "c025": {
+  "constant (shape transfer)": {
+   "mae": 0.0891,
+   "n": 109
+  },
+  "steps^-1/2 (convex bound)": {
+   "mae": 0.1607,
+   "n": 109
+  },
+  "learning-rate area": {
+   "mae": 0.3396,
+   "n": 109
+  },
+  "fitted step rescaling": {
+   "mae": 0.0837,
+   "n": 109
+  },
+  "fitted rule (this paper)": {
+   "mae": 0.083,
+   "n": 109
+  }
+ }
+}
